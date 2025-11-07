@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="yeni.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <title>Uyku Kalitesi Değerlendirme</title>
+</head>
+<body>
+  <header>
+    <h1>Uyku Kalitesi Takibi</h1>
+  </header>
+  
+  <main>
+    <!-- Giriş Formu -->
+    <section id="giris">
+      <h2>Giriş Yap</h2>
+      <form id="kullanici-formu">
+        <input type="text" id="isim" placeholder="Adınız" required>
+        <input type="email" id="eposta" placeholder="E-posta Adresiniz" required>
+        <button type="submit">Devam Et</button>
+        
+      </form>
+
+    </section>
+
+    <!-- Değerlendirme ve Grafik Bölümü -->
+    <section id="degerlendirme-ve-grafikler" style="display: none;">
+      <h2 id="hosgeldiniz">Hoş Geldiniz!</h2>
+      
+      <script src="yeni.js"></script>
+      <!-- Değerlendirme -->
+      <section id="degerlendirme">
+        <h3>Uyku Kalitesini Derecelendir</h3>
+        <label for="duygusal">Duygusal Durum:</label>
+        <select id="duygusal">
+          <option value="5">Çok huzurluydu, derin bir uyku çektim</option>
+          <option value="4">Huzurluydu, genel olarak rahattım</option>
+          <option value="3">Biraz huzursuzdu</option>
+          <option value="2">Oldukça huzursuzdu</option>
+          <option value="1">Tamamen huzursuz ve rahatsız ediciydi</option>
+        </select>
+
+        <label for="fiziksel">Fiziksel Durum:</label>
+        <select id="fiziksel">
+          <option value="5">Sabah tamamen zinde ve enerjik hissettim</option>
+          <option value="4">Hafif yorgunluk hissettim</option>
+          <option value="3">Biraz sersemlemiş hissettim</option>
+          <option value="2">Yorgun ve uykusuz hissettim</option>
+          <option value="1">Aşırı yorgun ve enerjisizdim</option>
+        </select>
+
+        <label for="sureklilik">Uykunun Sürekliliği:</label>
+        <select id="sureklilik">
+          <option value="5">Uykum hiç bölünmedi</option>
+          <option value="4">Çok az uyandım</option>
+          <option value="3">Birkaç kez uyandım</option>
+          <option value="2">Sık sık uyandım</option>
+          <option value="1">Uzun süre uyuyamadım</option>
+        </select>
+
+        <button id="veri-kaydet">Kaydet</button>
+      </section>
+           <!-- Veri Listesi ve Silme -->
+           <section id="veri-listesi">
+            <h3>Kaydedilen Veriler</h3>
+         <ul id="veri-tablo"></ul>
+              </section>
+      <!-- Uyku Kalitesi ve Tavsiye -->
+      <section id="uyku-kalitesi-ve-tavsiyeler">
+        <div id="uyku-kalitesi"></div>
+        <div id="tavsiye-mesaji"></div>
+      </section>
+
+  
+    </section>
+  </main>
+
+  <script src="yeni.js"></script>
+</body>
+</html>

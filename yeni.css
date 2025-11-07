@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffe6f2;
+  color: #333;
+}
+
+header {
+  background: #ffccdf;
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+}
+img {
+  display: block;
+  width: auto;
+  height: auto;
+}
+
+
+main {
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+form, select, button {
+  display: block;
+  margin: 1rem 0;
+  padding: 0.5rem;
+  width: 100%;
+  max-width: 300px;
+}
+
+button {
+  background: #ff99c8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff85b3;
+}
+
+h2, h3 {
+  color: #ff66a3;
+}
+
+#degerlendirme-ve-grafikler {
+  display: none;
+}
+
+#veri-listesi {
+  margin-top: 30px;
+}
+
+#veri-tablo {
+  list-style-type: none;
+  padding: 0;
+}
+
+#veri-tablo li {
+  background-color: #f9f9f9;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#veri-tablo li button {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#veri-tablo li button:hover {
+  background-color: #e53935;
+}
+
+#grafikler {
+  margin-top: 30px;
+  text-align: center;
+}
+
+#grafikCanvas {
+  width: 100%;
+  height: 400px;
+  margin-top: 20px;
+}
